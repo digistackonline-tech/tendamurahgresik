@@ -16,7 +16,7 @@ const CONFIG = {
   phoneDisplay2: "0895-3512-87502",
   waName2: "Sherly Charima Dewi",
   address: "Dsn Karangasem DS karangandong Rt 03 RW 04, Kecamatan Driyorejo kab Gresik Jawa Timur",
-  waDefaultMessage: "Halo Wiguna Tenda,saya ingin bertanya terkait dengan  informasi Tenda:\n\nhttps://tendamurahgresik.com/",
+  waDefaultMessage: "Halo saya tertarik dengan tenda baru.",
   email: "wigunatenda@gmail.com", // Asli
   hours: "Senin - Sabtu, 08.00 - 17.00 WIB", // TODO: jam operasional asli
   mapsUrl: "https://maps.app.goo.gl/rk2h2NR67kL8tHrf9", // Google Maps resmi
